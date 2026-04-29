@@ -1,0 +1,189 @@
+@keyframes slideUp{
+  from{
+    transform: translateY(30px);
+  }
+
+  to{
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Posisi kontainer ke sisi kiri */
+  justify-content: center; /* Center secara vertikal */
+  height: 100vh;
+  padding-left: 120px; /* Tambahkan jarak kiri */
+  position: relative; /* Agar header bisa diposisikan absolut */
+  position: relative;
+
+    animation-name: slideUp;
+  animation-duration: 1s;
+  animation-timing-function: ease-in;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+}
+
+.background{
+  background-image: url(./assets/bg.avif);
+  background-size: 100%;
+}
+
+.header {
+  position: absolute; /* Header tetap di atas */
+  display: flex;
+  justify-content: start;
+  top: 20px; /* Jarak dari atas */
+  left: 100px; /* Jarak dari kiri */
+  font-weight: bold;
+  color: white;
+  margin-bottom: 0; /* Hilangkan margin bawah */
+  font-family: 'Satoshi', sans-serif;
+}
+
+.logo {
+  width: 50px; /* Atur lebar gambar */
+  height: auto; /* Atur tinggi secara otomatis agar proporsional */
+  margin-top: 13px;
+}
+
+.header p{
+  margin-top: 31px;
+  margin-left: 10px;
+}
+
+.AllCard{
+  display: flex;
+  position: absolute;
+  margin-left: -70px;
+  margin-bottom: 15px;
+
+  animation-name: fadeIn;
+  animation-duration: 1s;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+.card {
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1), 0 0 20px rgba(255, 255, 255, 0.5);
+  padding: 20px;
+  margin: 17px;
+  text-align: center;
+  max-width: 400px;
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(44, 44, 46, 0.3); /* Ubah di sini untuk transparansi */
+  
+}
+
+.card .card-image{
+  max-width: 100%;
+  height: auto;
+  max-height: 200px;
+  margin-bottom: 12px;
+
+  transition-property: transform;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+  transition-delay: 0s;
+}
+
+
+.card .card-image:hover{
+  transform: translateY(-10px);
+}
+
+.card .card-title{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: white;
+}
+
+.card .card-text{
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.shop-now-btn1 {
+  background-color: transparent;
+  border-style: solid;
+  border-color: white;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  margin-right: 20px;
+  margin-top: 10px;
+
+  animation-name: fadeIn;
+  animation-duration: 1s;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+
+  transition-property: transform;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+  transition-delay: 0s;
+}
+
+.shop-now-btn1:hover {
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+  border-color: gray;
+  transform: translateY(-10px);
+}
+
+.Home-btn{
+  background-color: transparent;
+  border-style: solid;
+  border-color: white;
+  color: white;
+  font-size: 16px;
+  padding: 12px 24px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: absolute; /* Posisi absolut */
+  top: 20px; /* Jarak dari atas */
+  right: 20px; /* Jarak dari kanan */
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  margin-right: 60px;
+
+  animation-name: slideUp;
+  animation-duration: 1s;
+  animation-timing-function: ease-in;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-fill-mode: none;
+
+  animation-name: fadeIn;
+  animation-duration: 1s;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+
+  transition-property: transform;
+  transition-duration: 0.3s;
+  transition-timing-function: ease;
+  transition-delay: 0s;
+}
+
+.Home-btn:hover {
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+  border-color: gray;
+}

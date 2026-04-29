@@ -1,0 +1,298 @@
+/* HeroSection.css */
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Posisi kontainer ke sisi kiri */
+    justify-content: center; /* Center secara vertikal */
+    height: 100vh;
+    padding: 0px;
+    text-align: left; /* Teks rata kiri */
+    padding-left: 120px; /* Tambahkan jarak kiri */
+    position: relative; /* Agar header bisa diposisikan absolut */
+  }
+  
+  .background{
+    background-image: url(./assets/bg.avif);
+    background-size: 100%;
+  }
+  
+  .header {
+    position: absolute; /* Header tetap di atas */
+    display: flex;
+    justify-content: start;
+    top: 20px; /* Jarak dari atas */
+    left: 100px; /* Jarak dari kiri */
+    font-weight: bold;
+    color: white;
+    margin-bottom: 0; /* Hilangkan margin bawah */
+    font-family: 'Satoshi', sans-serif;
+  }
+  
+  .header2 {
+    display: flex;
+    top: 40px; /* Jarak dari atas */
+    left: 100px; /* Jarak dari kiri */
+    color: white;
+    margin-bottom: 0; /* Hilangkan margin bawah */
+    font-family: 'Satoshi', sans-serif;
+  }
+  
+  .logo {
+    width: 50px; /* Atur lebar gambar */
+    height: auto; /* Atur tinggi secara otomatis agar proporsional */
+    margin-top: 15px;
+  }
+  
+  .header p{
+    margin-top: 31px;
+    margin-left: 10px;
+  }
+  
+  .content {
+    flex-direction: column; /* Susun konten secara vertikal */
+    justify-content: flex-start; /* Mulai dari atas */
+    align-items: flex-start; /* Rata kiri */
+    width: 100%;
+    max-width: 1200px;
+  }
+  
+  @keyframes slideUp{
+    from{
+      transform: translateY(30px);
+    }
+  
+    to{
+      transform: translateY(0);
+    }
+  }
+  
+  .text-content {
+    max-width: 600px;
+    margin-bottom: 60px; /* Tambahkan jarak bawah */
+    font-family: 'Satoshi', sans-serif;
+  
+  }
+  
+  .text-content h1 {
+    font-size: 60px; /* Ukuran yang sesuai */
+    font-weight: bold;
+    color: white;
+    margin-bottom: -20px;
+    font-family: 'Satoshi', sans-serif;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+    
+  }
+  
+  .text-content h3 {
+    font-size: 20px; /* Ukuran yang sesuai */
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+    font-family: 'Satoshi', sans-serif;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+  }
+  
+  .text-content p {
+    font-size: 18px;
+    color: white; /* Warna teks gelap untuk kontras */
+    margin-bottom: 20px;
+    font-family: 'Satoshi', sans-serif;
+  }
+  
+  .shop-now-btn {
+    background-color: transparent;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-right: 20px;
+    margin-top: 10px;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+  
+    transition-property: transform;
+    transition-duration: 0.3s;
+    transition-timing-function: ease;
+    transition-delay: 0s;
+  }
+  
+  .shop-now-btn:hover {
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    border-color: gray;
+    transform: translateY(-10px);
+  }
+  
+  .color-options {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+  }
+  
+  .color {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+    margin-top: 50px;
+  }
+  
+  .color.beige {
+    background-color: #333;
+    border-color: white;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+  }
+  
+  .color.dark {
+    background-color: #333;
+    border-color: white;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+  }
+  
+  .color.blue {
+    background-color: #333;
+    border-color: white;
+  
+    animation-name: slideUp;
+    animation-duration: 1s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 1;
+    animation-direction: normal;
+    animation-fill-mode: none;
+  }
+  
+  .color:hover {
+    border: 2px solid #999;
+  }
+  
+  .canvas-container {
+    flex: 1;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 650px;
+    height: 650px;
+    margin-top: 111px;
+    margin-right: 30px;
+    margin-left: 30px;
+    border-radius: 15px;
+    
+  }
+  
+  .tempat{
+    display: flex;
+  }
+  
+  .border-box {
+    border-radius: 15px;
+    width: 550px; /* Lebar kotak */
+    height: 620px; /* Tinggi kotak */
+    border: 2px solid white; /* Border kotak */
+    background-color: transparent; /* Tidak ada isi */
+    margin-top: 70px;
+    position: relative;
+  }
+  
+  .Content1{
+    color: white;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  
+  .Main-Content{
+    color: white;
+    margin-top: 20px;
+    margin-left: 10px;
+    text-align: center;
+    font-size: 40px;
+  }
+  
+  .paragraph-product{
+    color: gray;
+    margin-left: 35px;
+    margin-right: 30px;
+    margin-top: 10px;
+    align-items: center;
+    text-align: justify; 
+  }
+  
+  .paragraph-product2{
+    color: gray;
+    margin-left: 35px;
+    margin-right: 30px;
+    margin-top: 10px;
+    align-items: center;
+    text-align: justify;
+  }
+  
+  .paragraph-product3{
+    color: gray;
+    margin-left: 10px;
+    margin-right: 30px;
+    align-items: center;
+  }
+  
+  .Show-3d-btn {
+    background-color: transparent;
+    border-style: solid;
+    border-color: white;
+    color: white;
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* transition: all 0.3s ease; */
+    margin-right: 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    position: absolute;
+    right: 6px;
+    bottom: 15px;
+  
+  }
+  
+  .Show-3d-btn:hover {
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    border-color: gray;
+    /* transform: translateY(-10px); */
+  }
+  
